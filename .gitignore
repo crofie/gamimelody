@@ -1,0 +1,21 @@
+# external assets and weights
+Variation-Transformer/
+soundfonts/
+tools/
+*.sf2
+*.pth
+
+# generated outputs and media
+output/
+*.mid
+*.midi
+*.mp3
+*.wav
+*.ogg
+
+# python / env
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store

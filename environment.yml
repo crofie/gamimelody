@@ -1,0 +1,23 @@
+name: gamimelody
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=1.26.4
+  - scipy
+  - tqdm
+  - pip:
+      # CUDA 12.8 build, swap index if on another CUDA version, cpu version is not tested
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.7.1+cu128
+
+      - music21==10.5.2
+      - pretty_midi==0.2.11.post0
+      - mido
+
+      # VT dependencies
+      - miditoolkit==0.1.16
+      - chorder==0.1.4
+
+      - pyfluidsynth==1.4.0

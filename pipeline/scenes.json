@@ -1,0 +1,172 @@
+{
+  "calm_town": {
+    "mode": "major",
+    "energy": "low",
+    "register": "normal",
+    "distance": "close",
+    "instrumentation": {
+      "melody": {
+        "name": "Flute",
+        "program": 73,
+        "range": [60, 96]
+      },
+      "inner": {
+        "name": "Pizzicato Strings",
+        "program": 45,
+        "range": [48, 79],
+        "velocity": -6
+      },
+      "bass": {
+        "name": "Acoustic Bass",
+        "program": 32,
+        "range": [28, 55]
+      }
+    },
+    "tempo_scale": 0.95,
+    "level": -6,
+    "accent_scale": 0.7,
+    "shift": {},
+    "loudness_dbfs": -17
+  },
+  "tense_dungeon": {
+    "mode": "minor",
+    "energy": "mid",
+    "register": "low",
+    "distance": "close",
+    "instrumentation": {
+      "melody": {
+        "name": "Bassoon",
+        "program": 70,
+        "range": [34, 77]
+      },
+      "inner": {
+        "name": "Tremolo Strings",
+        "program": 44,
+        "range": [40, 76],
+        "legato": true,
+        "max_hold": 2.0,
+        "velocity": -10
+      },
+      "bass": {
+        "name": "Contrabass",
+        "program": 43,
+        "range": [28, 55]
+      }
+    },
+    "tempo_scale": 0.9,
+    "level": -4,
+    "accent_scale": 1.0,
+    "shift": {
+      "melody": -12,
+      "inner": -12,
+      "bass": -12
+    },
+    "loudness_dbfs": -18
+  },
+  "boss_battle": {
+    "mode": "minor",
+    "energy": "high",
+    "register": "normal",
+    "distance": "close",
+    "instrumentation": {
+      "melody": {
+        "name": "Brass Section",
+        "program": 61,
+        "range": [48, 84]
+      },
+      "inner": {
+        "name": "String Ensemble 1",
+        "program": 48,
+        "range": [40, 84],
+        "velocity": -6
+      },
+      "bass": {
+        "name": "Contrabass",
+        "program": 43,
+        "range": [28, 55]
+      }
+    },
+    "tempo_scale": 1.15,
+    "level": 12,
+    "accent_scale": 1.6,
+    "shift": {
+      "bass": -12
+    },
+    "percussion": {
+      "pattern": "battle",
+      "timpani": true,
+      "phrase_bars": 4,
+      "velocity": -10
+    },
+    "loudness_dbfs": -14
+  },
+  "sad_memory": {
+    "mode": "minor",
+    "energy": "low",
+    "register": "normal",
+    "distance": "close",
+    "instrumentation": {
+      "melody": {
+        "name": "Music Box",
+        "program": 10,
+        "range": [60, 96]
+      },
+      "inner": {
+        "name": "String Ensemble 2",
+        "program": 49,
+        "range": [48, 79],
+        "legato": true,
+        "max_hold": 2.0,
+        "velocity": -12
+      },
+      "bass": {
+        "name": "Cello",
+        "program": 42,
+        "range": [36, 64],
+        "legato": true,
+        "max_hold": 2.0,
+        "velocity": -6
+      }
+    },
+    "tempo_scale": 0.8,
+    "level": -10,
+    "accent_scale": 0.5,
+    "shift": {},
+    "loudness_dbfs": -20
+  },
+  "normal_encounter": {
+    "mode": "major",
+    "energy": "high",
+    "register": "normal",
+    "distance": "close",
+    "instrumentation": {
+      "melody": {
+        "name": "Trumpet",
+        "program": 56,
+        "range": [55, 84]
+      },
+      "inner": {
+        "name": "String Ensemble 1",
+        "program": 48,
+        "range": [40, 84],
+        "velocity": -8
+      },
+      "bass": {
+        "name": "Electric Bass (pick)",
+        "program": 34,
+        "range": [28, 55]
+      }
+    },
+    "tempo_scale": 1.1,
+    "level": 8,
+    "accent_scale": 1.3,
+    "shift": {},
+    "percussion": {
+      "pattern": "action",
+      "timpani": false,
+      "phrase_bars": 8,
+      "velocity": -12
+    },
+    "loudness_dbfs": -15
+  }
+}
